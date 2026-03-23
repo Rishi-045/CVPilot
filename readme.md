@@ -1,4 +1,4 @@
-# 🚀 AI Resume Analyzer Backend
+# 🚀 CV Pilot Backend
 
 Backend service for an AI-powered platform that analyzes resumes against job descriptions, optimizes them for ATS (Applicant Tracking Systems), and generates interview questions.
 
@@ -47,7 +47,7 @@ backend/
 ## ⚙️ Installation & Setup
 
 ### 1️⃣ Clone the repository
-- git clone https://github.com/your-username/your-repo-name.git
+- git clone https://github.com/Rishi-045/CVPilot.git
 - cd backend
 
 ### 2️⃣ Install Dependencies
@@ -58,7 +58,7 @@ backend/
 - MONGO_URL=your_mongodb_connection
 - JWT_SECRET=your_secret_key
 - GEMINI_API_KEY=your_openai_key
-- CLIENT_URL=http://localhost:5173
+- CLIENT_URL=your__frontend_Url
 
 ### 🚀 Run the Server
 - npm run dev
